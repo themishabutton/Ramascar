@@ -1,0 +1,18 @@
+180 modules loaded 0 errors
+Map 2000 1000 689018
+Solo 71 400 472
+100 1 1 26 100
+africa 1489 1332 963230
+asia 1536 1350 1202586
+europe 1422 1254 831821
+northamerica 1655 1224 738172
+southamerica 1165 1420 587124
+[Session] QA1 joined multiplayer, stage=idle
+[Session] stage -> lobby
+[Session] QA2 joined multiplayer, stage=lobby
+[Session] stage -> spawn
+[Session] match started with 2 commanders
+[Session] stage -> playing
+playing 300 0 2
+1 472 300 1 25 0
+2 473 300 1 32 0

@@ -1,0 +1,4 @@
+*.rbxlx
+.art/
+__pycache__/
+*.pyc

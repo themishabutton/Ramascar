@@ -1,0 +1,974 @@
+[
+  {
+    "module": "src/client/Audio/AudioDirector.luau",
+    "from": "28daa1a:AudioDirector.luau",
+    "sourceSha256": "5dd42bb356bba9419e9fd46a15ae82542e97f995825e649bd65aca7d7dc254d6",
+    "builtSha256": "2e48dcf608655b0c0cebf29fb8adf89bdc44c14759c0ea668a6b9e0ebe9c5c29"
+  },
+  {
+    "module": "src/client/Audio/MusicMood.luau",
+    "from": "28daa1a:MusicMood.luau",
+    "sourceSha256": "399992cf898fc77b6f01cb3eba025053f231aebc775951a77e7a37ca298b34a0",
+    "builtSha256": "399992cf898fc77b6f01cb3eba025053f231aebc775951a77e7a37ca298b34a0"
+  },
+  {
+    "module": "src/client/Audio/Playlist.luau",
+    "from": "28daa1a:Playlist.luau",
+    "sourceSha256": "465716f118206fb477533f55972ba8d4c4361d5731f42fa399ef342195d8c6ef",
+    "builtSha256": "465716f118206fb477533f55972ba8d4c4361d5731f42fa399ef342195d8c6ef"
+  },
+  {
+    "module": "src/client/Main.luau",
+    "from": "28daa1a:Main.luau",
+    "sourceSha256": "d7580cc4935c4f49cc8068d09ab01c35797bb0f1deeceff55d1046805550c8f8",
+    "builtSha256": "d3110f3abab5ea5afe3eb16b5d2adf4f17d3613bc471bf2deeae47f049096ee5"
+  },
+  {
+    "module": "src/client/Map/AtlasReady.luau",
+    "from": "28daa1a:AtlasReady.luau",
+    "sourceSha256": "b8ba199fd5538e699a55fe68e8a726bf510f5a59d14148a28337505c416c9c57",
+    "builtSha256": "b8ba199fd5538e699a55fe68e8a726bf510f5a59d14148a28337505c416c9c57"
+  },
+  {
+    "module": "src/client/Map/Countryball.luau",
+    "from": "28daa1a:Countryball.luau",
+    "sourceSha256": "6c82fd9ac753452e59ff8ffe5f63d7cb52bbb9c902a5152afdebf2fa6366fa1d",
+    "builtSha256": "528f5fb5aceae58857c266c19a9f366b84891afd4567645ba87f203181c953f0"
+  },
+  {
+    "module": "src/client/Map/FalloutGlow.luau",
+    "from": "28daa1a:FalloutGlow.luau",
+    "sourceSha256": "0ab75208e752d25cba70293e09c809da8e90ae58ec50908745ce91c519e867a3",
+    "builtSha256": "0ab75208e752d25cba70293e09c809da8e90ae58ec50908745ce91c519e867a3"
+  },
+  {
+    "module": "src/client/Map/FrameClock.luau",
+    "from": "28daa1a:FrameClock.luau",
+    "sourceSha256": "831bf08e81fbd60cdffb8cd5c3f65fc016e0fadd97570b2e550e98175db5490e",
+    "builtSha256": "831bf08e81fbd60cdffb8cd5c3f65fc016e0fadd97570b2e550e98175db5490e"
+  },
+  {
+    "module": "src/client/Map/FrontLayer.luau",
+    "from": "28daa1a:FrontLayer.luau",
+    "sourceSha256": "f267c474e5e95cc573ed982340d6bc2d11059331982d711b77fed5e43623e949",
+    "builtSha256": "613c88b1b10350b7dc841cfae00c69cee3edf1fb74ef9e950949213465b1d608"
+  },
+  {
+    "module": "src/client/Map/FxLayer.luau",
+    "from": "28daa1a:FxLayer.luau",
+    "sourceSha256": "1a02231fad03d42ced4faa48844a2cc7984bf8a744c647f30810549c173ed7b9",
+    "builtSha256": "9732d18ee0584eee5be684cbf7e859a879e9160a323f42da29fcfc801db85128"
+  },
+  {
+    "module": "src/client/Map/MapCamera.luau",
+    "from": "28daa1a:MapCamera.luau",
+    "sourceSha256": "f51562bc5796fee8a94b7c8538da02b65528ed60b48cd8926e99364e065d3eb0",
+    "builtSha256": "21806621b791c03b36e4ba48d1f8c0aaa9e1428f4787a1b3a270250a7e9ac074"
+  },
+  {
+    "module": "src/client/Map/MapInput.luau",
+    "from": "28daa1a:MapInput.luau",
+    "sourceSha256": "9527aa3d4f35fdd51510c5f83819cc8c8c8fa10d0218e35408e801653b266d7a",
+    "builtSha256": "9527aa3d4f35fdd51510c5f83819cc8c8c8fa10d0218e35408e801653b266d7a"
+  },
+  {
+    "module": "src/client/Map/MapSurface.luau",
+    "from": "28daa1a:MapSurface.luau",
+    "sourceSha256": "933496d473965352b3598a57f122434cb5f78de5a1f797e9dc5171a10cd4b2ec",
+    "builtSha256": "125cfca3ff779d8aaee8536f5239d63e6ae025c85ff065072ed330da58f1e8d1"
+  },
+  {
+    "module": "src/client/Map/MapView.luau",
+    "from": "28daa1a:MapView.luau",
+    "sourceSha256": "095fc7cabc6caf15f44ace8808733907444fc9206c2262ad4124e96cc6d92777",
+    "builtSha256": "095fc7cabc6caf15f44ace8808733907444fc9206c2262ad4124e96cc6d92777"
+  },
+  {
+    "module": "src/client/Map/NameLayer.luau",
+    "from": "28daa1a:NameLayer.luau",
+    "sourceSha256": "9be9997ba71d3816fa9e53dc495a5168b59635323f88e3e04b1dbf95ab9ad8d2",
+    "builtSha256": "ead666d749833e342444bab0d2e2372420249648699b64d2cfec1affd1f399e9"
+  },
+  {
+    "module": "src/client/Map/RangeLayer.luau",
+    "from": "28daa1a:RangeLayer.luau",
+    "sourceSha256": "42c4979b0114eb4e0b55a79c4b57148bf007fce53796d7965592526b737ffe0a",
+    "builtSha256": "42c4979b0114eb4e0b55a79c4b57148bf007fce53796d7965592526b737ffe0a"
+  },
+  {
+    "module": "src/client/Map/RoadLayer.luau",
+    "from": "28daa1a:RoadLayer.luau",
+    "sourceSha256": "f42788ef23c57d5aa6c2919b1437247962d51869dd06e3ffe909ccb5325ab679",
+    "builtSha256": "c5e68a1c355eee588f6ae759a59b3651b5398ff71f47c58a1a82f51c19d9af15"
+  },
+  {
+    "module": "src/client/Map/StructureLayer.luau",
+    "from": "28daa1a:StructureLayer.luau",
+    "sourceSha256": "adb0d307d92a16a76f9657915458f2f292ec198976ee1c98943e083c51f44f95",
+    "builtSha256": "f352978887f3e51ed4fa9a8b0ef752fec102f8148dcd12dc365d245819b3ad3e"
+  },
+  {
+    "module": "src/client/Map/TrailBudget.luau",
+    "from": "28daa1a:TrailBudget.luau",
+    "sourceSha256": "380ddcd78e5273129f4e42ca64507dacbd021b37220212510b65300f4a9f1e82",
+    "builtSha256": "380ddcd78e5273129f4e42ca64507dacbd021b37220212510b65300f4a9f1e82"
+  },
+  {
+    "module": "src/client/Map/UnitLayer.luau",
+    "from": "28daa1a:UnitLayer.luau",
+    "sourceSha256": "0c8ea69383162a34ce57efa989b0edff3bf7b9eb0ded6fc2b8187b62a7f20271",
+    "builtSha256": "7ff747d75839bfbf7ac5038f5d8fd8b989ebbdeb6d219b26435d2eff6daf22b1"
+  },
+  {
+    "module": "src/client/Map/ViewRules.luau",
+    "from": "28daa1a:ViewRules.luau",
+    "sourceSha256": "2c1732e498b329fe59fb53898e6537567b4f742ee4e96089750b188c7e9635ae",
+    "builtSha256": "2c1732e498b329fe59fb53898e6537567b4f742ee4e96089750b188c7e9635ae"
+  },
+  {
+    "module": "src/client/Map/WakeRoute.luau",
+    "from": "28daa1a:WakeRoute.luau",
+    "sourceSha256": "b6bdc1018add4f05fb0b4570b75cebb37995f4614dd3ab4db00561dc6fdc29d4",
+    "builtSha256": "b6bdc1018add4f05fb0b4570b75cebb37995f4614dd3ab4db00561dc6fdc29d4"
+  },
+  {
+    "module": "src/client/Session.luau",
+    "from": "28daa1a:Session.luau",
+    "sourceSha256": "65b66fe90d01435ff95bb7b5de776e0c64e198e3f7218bf0f04447da4332eea3",
+    "builtSha256": "32eb2564a5ff9a12bea03bcf9fc65c1539f1a36ad7abcda46a8ee0b5a038ad17"
+  },
+  {
+    "module": "src/client/UI/AlertBanner.luau",
+    "from": "28daa1a:AlertBanner.luau",
+    "sourceSha256": "9b673cc188408ad5696492ced8fe9ad65fb31fce4de8312053a66a22724107b0",
+    "builtSha256": "aafd5261be5bc0436a957543d90fa74479be417a17b75a9f3d6c77850cdef6ce"
+  },
+  {
+    "module": "src/client/UI/AttacksPanel.luau",
+    "from": "28daa1a:AttacksPanel.luau",
+    "sourceSha256": "141d2f00d781236ff45ee69b98d651f8d61fbcf598a2aebcaf0a7bfdda99cbdc",
+    "builtSha256": "04d16ce0bf994e64e7880ea58905a7c3628b4844736e058e153a397a8272ee5c"
+  },
+  {
+    "module": "src/client/UI/Banner.luau",
+    "from": "28daa1a:Banner.luau",
+    "sourceSha256": "6d35d6ffe39f951f18f2e4a110b367f9e372c635541a1775af56490e029f4c49",
+    "builtSha256": "c36cc7af9281a289138c429bb602b0f9c4cb71ac4519dc6e8586a1b7455ca14a"
+  },
+  {
+    "module": "src/client/UI/BorderTracker.luau",
+    "from": "28daa1a:BorderTracker.luau",
+    "sourceSha256": "470d6df26be215fe6d6b22c780d91eb5d638dca8618859b47ea75d12a8bcf6b5",
+    "builtSha256": "470d6df26be215fe6d6b22c780d91eb5d638dca8618859b47ea75d12a8bcf6b5"
+  },
+  {
+    "module": "src/client/UI/BuildButton.luau",
+    "from": "28daa1a:BuildButton.luau",
+    "sourceSha256": "4b7d63eb63fcc1a448ab65e613f38532a78818372114741b55f5302fda8a907a",
+    "builtSha256": "c3433c74eab4f1833f5b46cdd7954641667c04242eafeaedea1203d10ba83821"
+  },
+  {
+    "module": "src/client/UI/BusyChip.luau",
+    "from": "28daa1a:BusyChip.luau",
+    "sourceSha256": "91621c06f10bd6de0ea32681920ef54197f57ac0ad4f340410a9daaa106e8c72",
+    "builtSha256": "02206986b4d30a672371c0a543908a1209a4362ff3e9e54678846b219f8dad84"
+  },
+  {
+    "module": "src/client/UI/ChestView.luau",
+    "from": "28daa1a:ChestView.luau",
+    "sourceSha256": "4a8833c3ec62506d0c632ace87fe85d1f8990867492870335f3035cfd4e4708d",
+    "builtSha256": "4df283686ef44f64144bd6a38bd45e93d558dce9f53d3cb8c4319fbcddd1c5ea"
+  },
+  {
+    "module": "src/client/UI/Coach.luau",
+    "from": "28daa1a:Coach.luau",
+    "sourceSha256": "abb2af7ca6bb0080a744d6207229fc671b523cc4e8f209bacc0f020e89970975",
+    "builtSha256": "3a44fe906ed2b1de895833d0c1fc25e5cff2c6d339971a66e9e5b3281abf12d2"
+  },
+  {
+    "module": "src/client/UI/CommandBar.luau",
+    "from": "28daa1a:CommandBar.luau",
+    "sourceSha256": "8266875d0da9e6898425a2410f6c26038c7c88c8851ef5e75916b9a11cfc63b4",
+    "builtSha256": "6bb1f5ced524d33cef69dab4a561b1bffe674fae64e2a924c70e428bb9a8110c"
+  },
+  {
+    "module": "src/client/UI/CountLabel.luau",
+    "from": "28daa1a:CountLabel.luau",
+    "sourceSha256": "233b1f0e2fb54c48a33f88db6899cc37a064aaa2b366de7a5bc570c96dcd87ae",
+    "builtSha256": "6c2002f89c043db4980c81c5b5634df6b4311038daaa16eefa9d24b4750b35f4"
+  },
+  {
+    "module": "src/client/UI/EventFeed.luau",
+    "from": "28daa1a:EventFeed.luau",
+    "sourceSha256": "573d21b068dee1133bfec18171fb68f6deeaaf00ffeeaf392ad13bf57794136b",
+    "builtSha256": "5aa02b76312d3efe81cb39cfa1cdee941f956b23ba7b6c38af2bc3179b1397ae"
+  },
+  {
+    "module": "src/client/UI/FillBar.luau",
+    "from": "28daa1a:FillBar.luau",
+    "sourceSha256": "816e97a6058dde9dd440c416e7e3ebd2d8b50a82fcb279b30e2a905b1c4ebcc7",
+    "builtSha256": "fca310092da9b34e0e69ba9659d15d6fb94d37d4322a64bb920b7a44d39cb8f9"
+  },
+  {
+    "module": "src/client/UI/FloatText.luau",
+    "from": "28daa1a:FloatText.luau",
+    "sourceSha256": "328ef1f631583fc4983fa8d2ea68417c56d82882823e734e5e9a510953580351",
+    "builtSha256": "dcc8504465c26f0bf504f848618f2056ad953708c646b85015c2ec5a7b03a214"
+  },
+  {
+    "module": "src/client/UI/GameOver.luau",
+    "from": "28daa1a:GameOver.luau",
+    "sourceSha256": "4b6c9e25235b8f065bc7d7ca15061584239d11870b9e05e0c50c70391d39bc75",
+    "builtSha256": "f1f611ec1c8fffe7a0388561f2a41d63641ab752fb12d538b49df2b5199c27e7"
+  },
+  {
+    "module": "src/client/UI/GlassPanel.luau",
+    "from": "28daa1a:GlassPanel.luau",
+    "sourceSha256": "ade4ac6868a155db6f0e055074b1fb260c7c63730f9790739feae1a489b744a7",
+    "builtSha256": "d9bdb8b0a35f3968ad501a056d078f79cc9245f5978b739e6a1d437c3e500bb3"
+  },
+  {
+    "module": "src/client/UI/GlobeNotice.luau",
+    "from": "28daa1a:GlobeNotice.luau",
+    "sourceSha256": "14ce7c5064c6f9b0a2f2b245887ca82f9ffc40dd0da8025ce9db39fc6e0413f6",
+    "builtSha256": "b575b1baee03422ded67d248ec6d17542316f4217348a230db351bfede50ed49"
+  },
+  {
+    "module": "src/client/UI/HelpOverlay.luau",
+    "from": "28daa1a:HelpOverlay.luau",
+    "sourceSha256": "9ce36e0c9d482657baeecb32856585d528143aec58eebfa70d373d2de72a9b83",
+    "builtSha256": "ff1d19923b29e23d7f6d4c0fd5bcbd357b19033a9a07079ed825b004f6466af7"
+  },
+  {
+    "module": "src/client/UI/HoldRing.luau",
+    "from": "28daa1a:HoldRing.luau",
+    "sourceSha256": "3d729863d54adcc58748d0a5164baf209481a802e3c422935170fb288bff7e77",
+    "builtSha256": "51dac21d30f20656399eff56c7afe85eb7e9dd4deae44455fbc133abc0252369"
+  },
+  {
+    "module": "src/client/UI/Layered.luau",
+    "from": "28daa1a:Layered.luau",
+    "sourceSha256": "faaf435c49c3eb36e1e94c12280e0a7b0125f5af8d6b1afdc25339947291e8e5",
+    "builtSha256": "faaf435c49c3eb36e1e94c12280e0a7b0125f5af8d6b1afdc25339947291e8e5"
+  },
+  {
+    "module": "src/client/UI/Leaderboard.luau",
+    "from": "28daa1a:Leaderboard.luau",
+    "sourceSha256": "6977f7c528bdd8215f94c6390b6a36b6698503b9865ca4297ad8e13d5f75754e",
+    "builtSha256": "4580da7848cf4f925fa20e5e0e352a20f191801c16b835356ad865500e05a97d"
+  },
+  {
+    "module": "src/client/UI/Locker.luau",
+    "from": "28daa1a:Locker.luau",
+    "sourceSha256": "3f99ddf618853b9c11e1ae8ca1a488665ef64b3bee09f80c62d50e1887d9a2b2",
+    "builtSha256": "dd01c5f95a27ac1e9d64e9307dd7ec67b6d7150482d7e12bb79e6fa4f65db013"
+  },
+  {
+    "module": "src/client/UI/MapPicker.luau",
+    "from": "28daa1a:MapPicker.luau",
+    "sourceSha256": "c34fe399f82eb5caf3155d1efe0787c0a88f1a8e798a97f16aadb0bde0e69b45",
+    "builtSha256": "7bfc606da343baa42950b805fed39cf271270d8681f2bea130ed837eef87c947"
+  },
+  {
+    "module": "src/client/UI/PartyPanel.luau",
+    "from": "28daa1a:PartyPanel.luau",
+    "sourceSha256": "c55528ea74e3a54e6d164ad4d798b5ab8a389bcb141cd954786cea2524c80c0a",
+    "builtSha256": "17be7f85486796096c6c90ad76e4ac8aa38cb14b38d3be5e8fdee5cfa91128ac"
+  },
+  {
+    "module": "src/client/UI/PauseMenu.luau",
+    "from": "28daa1a:PauseMenu.luau",
+    "sourceSha256": "76835fcf03451fef53adfbf872fe285931d50b806ce225442a9d712173556bab",
+    "builtSha256": "dac626bef0c2913e293a7f7e7fb30b49417d803973b407998e45f9f12160724e"
+  },
+  {
+    "module": "src/client/UI/PlaceConfirm.luau",
+    "from": "28daa1a:PlaceConfirm.luau",
+    "sourceSha256": "b7f3779918062903c4600e78d89badb5a832ecfcc3e0e836a480f59a1e78e0f4",
+    "builtSha256": "d69a93ce9fddbd83d433078bac42fa06a54a2e219b3b21c9456c4e5b4ba83f4e"
+  },
+  {
+    "module": "src/client/UI/RadialMenu.luau",
+    "from": "28daa1a:RadialMenu.luau",
+    "sourceSha256": "e42ec45147eb76966cb9b816506e3a8955268020c4ad137e1640f127a3c7f51f",
+    "builtSha256": "63c25de35c7883a8d8fdc73cd2c026db408795ce2ff5ec9bff469fbf18160f59"
+  },
+  {
+    "module": "src/client/UI/RatioSlider.luau",
+    "from": "28daa1a:RatioSlider.luau",
+    "sourceSha256": "545682fd208446158e7a704fe26e4ae1cb2525050741f90f1ca70f65e276bfa6",
+    "builtSha256": "995383680663b463cf46965e3f62bd3b5c068155054503c56f4a1535dd1b7c10"
+  },
+  {
+    "module": "src/client/UI/RotateCard.luau",
+    "from": "28daa1a:RotateCard.luau",
+    "sourceSha256": "2dd45e6aedb34a04ff84ce2d4f43562807c30a3c1042e91322b1c459aed60700",
+    "builtSha256": "e86cc5d4058e5ab3fc3df0cb89fc72d58d6cfa2bd7c6283293296aa99179f1ab"
+  },
+  {
+    "module": "src/client/UI/SpawnOverlay.luau",
+    "from": "28daa1a:SpawnOverlay.luau",
+    "sourceSha256": "b88037f52f1e6b2f442c435882f5fc966568a95c63b3866ffdfd0590efe82e8c",
+    "builtSha256": "d78d2c2c5ed55b3437cca62c9fb2b77af220eab7b46450f26240e5b0039071dd"
+  },
+  {
+    "module": "src/client/UI/SquareCorners.luau",
+    "from": "28daa1a:SquareCorners.luau",
+    "sourceSha256": "35859141b4f45d506e1ceaa88d02bfa62a2ece1a9c641cf6e8f577e0b88ddfb4",
+    "builtSha256": "35859141b4f45d506e1ceaa88d02bfa62a2ece1a9c641cf6e8f577e0b88ddfb4"
+  },
+  {
+    "module": "src/client/UI/TargetCard.luau",
+    "from": "28daa1a:TargetCard.luau",
+    "sourceSha256": "6bb0d2919ea459c843e011e4e4e782be583708c3e86737bc1e6b53d1046e74e9",
+    "builtSha256": "e4cae3f88f9bb85b7cfba5458b7f9d4d722c3e968147029c25349b49da8ce8b4"
+  },
+  {
+    "module": "src/client/UI/Telemetry.luau",
+    "from": "28daa1a:Telemetry.luau",
+    "sourceSha256": "458e7dc361df982400645ef67809fe0aabc4045fa499348a132c29fa2a41d43d",
+    "builtSha256": "f6c474cace89642ba0ef2b1d721b01acd4efca293c7b22b6f2e0144f295b9d7a"
+  },
+  {
+    "module": "src/client/UI/TitleScreen.luau",
+    "from": "28daa1a:TitleScreen.luau",
+    "sourceSha256": "95e0e2167b450f3516f8aa94dc92647f7d2ae44615590a478b6842bdc2e43785",
+    "builtSha256": "b76d16389f350aa1327b8b57aac347b1bd9f0b85fd4e93af9e6c7eb11a41864b"
+  },
+  {
+    "module": "src/client/UI/Tooltip.luau",
+    "from": "28daa1a:Tooltip.luau",
+    "sourceSha256": "6703586ed8b0f0255291f351996cfcc1f6f5f15d203f5531bad153f89c9b2476",
+    "builtSha256": "37d0a84b67ff481e954cd832eb6c610a0cf69b59d87243d0b03f63bf8776b01d"
+  },
+  {
+    "module": "src/client/UI/TopStatus.luau",
+    "from": "28daa1a:TopStatus.luau",
+    "sourceSha256": "cb1fa413d6475e762fe6a676cafb9ba19ec748fa0a761d868f0decf23e97b86e",
+    "builtSha256": "074f9c6953346cc2b46d703092943c3f9c39a1dea61ee23541f02db8f6dab61d"
+  },
+  {
+    "module": "src/client/UI/TouchRouter.luau",
+    "from": "28daa1a:TouchRouter.luau",
+    "sourceSha256": "bef00808afd2e31330747d7de429e7b6e57bd267b8bd9b5e488ead9f62c968c5",
+    "builtSha256": "f86dcd8dd935a169f17ce0edd3fef3f81f37285761ba122b0fc8a6cd5d6eeb04"
+  },
+  {
+    "module": "src/client/UI/TrayFit.luau",
+    "from": "28daa1a:TrayFit.luau",
+    "sourceSha256": "359191a5ae44338c82409833a6499fec35db289b90eb4f46b075cecdbc9228e2",
+    "builtSha256": "821698dce0ad2f968f3a2e7b5b59e89dfb77e75dd708afb2b132b4cf0b587d78"
+  },
+  {
+    "module": "src/client/UI/Tutorial.luau",
+    "from": "28daa1a:Tutorial.luau",
+    "sourceSha256": "486738c5f70fb1bb14892f2d29144d1491fa5d462c83ce9e58ea05869f943af0",
+    "builtSha256": "6323feaecc225ad637700204763ec222cd99d6916f703bcdc7f9655371acf746"
+  },
+  {
+    "module": "src/client/UI/UIAdvisor.luau",
+    "from": "28daa1a:UIAdvisor.luau",
+    "sourceSha256": "a4e3db7734b285ce12fcf599a2be28f39886ea9bd331a4c92462e3c16ef17150",
+    "builtSha256": "21e77b3daf09ced015040f372d89f2b04a4fbb3080010f0b1fcce6ef2305be84"
+  },
+  {
+    "module": "src/client/UI/UICtx.luau",
+    "from": "28daa1a:UICtx.luau",
+    "sourceSha256": "a24365933954bf9864952522407323e6774454b597c7df1f6c73b25eebb52048",
+    "builtSha256": "f51c9436ad6603f04f8d26739265a3010f80ec6b1a6ef34311437f597c498c25"
+  },
+  {
+    "module": "src/client/UI/UIInteract.luau",
+    "from": "28daa1a:UIInteract.luau",
+    "sourceSha256": "16523994e6205e48b15db1aeb38342ff413dbf5d8aa62f87334ec206fee81f68",
+    "builtSha256": "5441c456a58383af8414a844c5fd4cb53d363d6e1212ce563cf7cc9acaf7b67e"
+  },
+  {
+    "module": "src/client/UI/UIKern.luau",
+    "from": "28daa1a:UIKern.luau",
+    "sourceSha256": "445d569199455c2d29d34fe8ee70d78c438128071733c6685a0d2c62f43dc039",
+    "builtSha256": "445d569199455c2d29d34fe8ee70d78c438128071733c6685a0d2c62f43dc039"
+  },
+  {
+    "module": "src/client/UI/UILayoutProbe.luau",
+    "from": "28daa1a:UILayoutProbe.luau",
+    "sourceSha256": "725fa58d38fc74fcab62d369966590895b9d131c09019970034c2f7499124d22",
+    "builtSha256": "46b507db7c3c62a7fda21df74156275dd2136db9ab02c86f58a5c5db4417a902"
+  },
+  {
+    "module": "src/client/UI/UIMaps.luau",
+    "from": "28daa1a:UIMaps.luau",
+    "sourceSha256": "83a71d0cc755c7fbc2b43955f467c0fa528fa35bd2170831d58e78dd65377344",
+    "builtSha256": "83a71d0cc755c7fbc2b43955f467c0fa528fa35bd2170831d58e78dd65377344"
+  },
+  {
+    "module": "src/client/UI/UIRoot.luau",
+    "from": "28daa1a:UIRoot.luau",
+    "sourceSha256": "eab7bbe29d51c3065e22f5d57e107d539b3dca92c95b9cdd9283266c1892a471",
+    "builtSha256": "fae68b46d8c103695461962970eaf1c59caff0686df9e8152dcefd32c8df0303"
+  },
+  {
+    "module": "src/client/UI/UIRules.luau",
+    "from": "28daa1a:UIRules.luau",
+    "sourceSha256": "a399de57a807c843712fcfc426c98f2b8f83ceed0fdc4475a47d506d3d0ecdbd",
+    "builtSha256": "900ed88a2a17820a14f5c678b2ccd7bd8cb0b74251cd4ef32da64190e649579d"
+  },
+  {
+    "module": "src/client/UI/UITheme.luau",
+    "from": "28daa1a:UITheme.luau",
+    "sourceSha256": "b395444593e254324f65c84df1fc25eb280a19e12c712f4f0fa64db9462e3568",
+    "builtSha256": "465517c9fedf1ea043368d81caf0f893df59cd4dad4b87353099e19c3f4e367e"
+  },
+  {
+    "module": "src/client/UI/UnitCard.luau",
+    "from": "28daa1a:UnitCard.luau",
+    "sourceSha256": "925646102e32d9941cf3217aad45fa9778c19765a94b65358b3ffe9415747c42",
+    "builtSha256": "c9c44f0eb134106e48cd474dd998a4fdae00bcee24dd3698378363c38a4e695f"
+  },
+  {
+    "module": "src/client/UI/Widgets.luau",
+    "from": "28daa1a:Widgets.luau",
+    "sourceSha256": "cf9a7cd90846a6549c6896829dfd9c7fa657f43f1a11cd4f413d79b39b73b8f3",
+    "builtSha256": "1742d3fc17097f3f33e4541c8693a3767f2b855eafcede274c8260a87bab3957"
+  },
+  {
+    "module": "src/client/init.client.luau",
+    "from": "28daa1a:init.client.luau",
+    "sourceSha256": "d0d87d4ec193650093f6bb671a9e76622bc8e63d00b31e9b3b6b5486d51f3544",
+    "builtSha256": "3b4e76cbef617c19fedc7876866c42643ffe6e17e91720433bab540640a7fc06"
+  },
+  {
+    "module": "src/server/Analytics.luau",
+    "from": "28daa1a:Analytics.luau",
+    "sourceSha256": "e7009099d064ea2e47e7bfa2af490a9a9bdcb72f4b1dc2f5ab7a80467d21f9b5",
+    "builtSha256": "e7009099d064ea2e47e7bfa2af490a9a9bdcb72f4b1dc2f5ab7a80467d21f9b5"
+  },
+  {
+    "module": "src/server/BotFaces.luau",
+    "from": "28daa1a:BotFaces.luau",
+    "sourceSha256": "f10e39cf9ed1a7a89282560302d927209aea31b17a0436a54602a495bcf14a14",
+    "builtSha256": "f10e39cf9ed1a7a89282560302d927209aea31b17a0436a54602a495bcf14a14"
+  },
+  {
+    "module": "src/server/FreshServers.luau",
+    "from": "28daa1a:FreshServers.luau",
+    "sourceSha256": "0b3f01884e58339f74aa6b259bcb87b0a2ce2138556d4eefcf4ee26bd4389f2c",
+    "builtSha256": "0b3f01884e58339f74aa6b259bcb87b0a2ce2138556d4eefcf4ee26bd4389f2c"
+  },
+  {
+    "module": "src/server/Lobbies/LobbyDirectory.luau",
+    "from": "28daa1a:LobbyDirectory.luau",
+    "sourceSha256": "20bf60c48b9cc368bba9b1ff4697d38ab8211c8041451ec2ef3010c985ba9c45",
+    "builtSha256": "36e6a6c11d2d418bb7519aa6be019cbbf29917995f4bc26a6c22e7c05f6768f9"
+  },
+  {
+    "module": "src/server/Lobbies/LobbyHttp.luau",
+    "from": "28daa1a:LobbyHttp.luau",
+    "sourceSha256": "156420588bf998029b4ca777fd7b18775346ab1981b89f6413ee773233ff28c7",
+    "builtSha256": "7d34ed961a7a9697262414b66b6c1aa6dfcbf4904cceca72f0407e343131f4a9"
+  },
+  {
+    "module": "src/server/Lobbies/LobbyRules.luau",
+    "from": "28daa1a:LobbyRules.luau",
+    "sourceSha256": "37e3d9298fc28d2ce45768baeef21206aa13943b126d55ab7cbcce87c552ccac",
+    "builtSha256": "37e3d9298fc28d2ce45768baeef21206aa13943b126d55ab7cbcce87c552ccac"
+  },
+  {
+    "module": "src/server/Lobbies/LobbyStore.luau",
+    "from": "28daa1a:LobbyStore.luau",
+    "sourceSha256": "7ce9e66249c13b30a20e5ad7eb34b008c134b5280904a41baceb3295b19f64a6",
+    "builtSha256": "4dafccafc1ba47084a8a9eb6183704eea3117b38d8195c0ab2c3d8417686613d"
+  },
+  {
+    "module": "src/server/Lobbies/MatchHost.luau",
+    "from": "28daa1a:MatchHost.luau",
+    "sourceSha256": "e5f8be6510660d0010dedb4a1d12fd48bbc6f1d12251e161e12a548399c8eec2",
+    "builtSha256": "0f8687ed2f1a66ce305d87ac31da375579316d42efcdd037e860fe9e8451a4af"
+  },
+  {
+    "module": "src/server/Lobbies/Sha256.luau",
+    "from": "28daa1a:Sha256.luau",
+    "sourceSha256": "aa65ea10837cdfbdbe55b7cc3ad811ef11ddc95f2e0bb7896b3d7dadb76fb439",
+    "builtSha256": "aa65ea10837cdfbdbe55b7cc3ad811ef11ddc95f2e0bb7896b3d7dadb76fb439"
+  },
+  {
+    "module": "src/server/Lobbies/SharedClock.luau",
+    "from": "28daa1a:SharedClock.luau",
+    "sourceSha256": "cd10a569ec64f42b9276a670ed1a261accd2ad411b5626f4fd6f2f73516eb927",
+    "builtSha256": "cd10a569ec64f42b9276a670ed1a261accd2ad411b5626f4fd6f2f73516eb927"
+  },
+  {
+    "module": "src/server/Lobbies/Signing.luau",
+    "from": "28daa1a:Signing.luau",
+    "sourceSha256": "79e60a201db4ab16f28ea8d9f048c172311c40cfcddd826e07fb122103bd1e76",
+    "builtSha256": "744f16be38c3310114cc1961916b555b4e8ce03bd68a032e24ad7bc97413170b"
+  },
+  {
+    "module": "src/server/Lobbies/Teleports.luau",
+    "from": "28daa1a:Teleports.luau",
+    "sourceSha256": "a45208290bb16b580964e4e7fe78800806e91929abced9ede96140a1f5cbc679",
+    "builtSha256": "a45208290bb16b580964e4e7fe78800806e91929abced9ede96140a1f5cbc679"
+  },
+  {
+    "module": "src/server/MapData/Africa.luau",
+    "from": "28daa1a:Africa.luau",
+    "sourceSha256": "7c98de414024b870383e6f0f9fef051afc8526fff3a42cc162aa72ecc479c9be",
+    "builtSha256": "7c98de414024b870383e6f0f9fef051afc8526fff3a42cc162aa72ecc479c9be"
+  },
+  {
+    "module": "src/server/MapData/Asia.luau",
+    "from": "28daa1a:Asia.luau",
+    "sourceSha256": "4178a8c948acfaf94160435d1e10e8c6a82302c8a5bae31c21d9b4ab29651885",
+    "builtSha256": "4178a8c948acfaf94160435d1e10e8c6a82302c8a5bae31c21d9b4ab29651885"
+  },
+  {
+    "module": "src/server/MapData/Europe.luau",
+    "from": "28daa1a:Europe.luau",
+    "sourceSha256": "6b29adf14dfae31bfb4f27641913084189739e97b423812f5a5315e603cda360",
+    "builtSha256": "6b29adf14dfae31bfb4f27641913084189739e97b423812f5a5315e603cda360"
+  },
+  {
+    "module": "src/server/MapData/NorthAmerica.luau",
+    "from": "28daa1a:NorthAmerica.luau",
+    "sourceSha256": "842f198ba7d6d44df960c7e201bba94e50642d9eee1642a73040bf787949d1e6",
+    "builtSha256": "842f198ba7d6d44df960c7e201bba94e50642d9eee1642a73040bf787949d1e6"
+  },
+  {
+    "module": "src/server/MapData/SouthAmerica.luau",
+    "from": "28daa1a:SouthAmerica.luau",
+    "sourceSha256": "55794877a3267b39e5752d11dce38b1477772c80bb53e94faf4aeb9ab91a59aa",
+    "builtSha256": "55794877a3267b39e5752d11dce38b1477772c80bb53e94faf4aeb9ab91a59aa"
+  },
+  {
+    "module": "src/server/MatchServer.luau",
+    "from": "28daa1a:MatchServer.luau",
+    "sourceSha256": "dee2313f0e3eac18ff2b0a4fc3269cd1f642ee2688409f4e941ba44dccd3a203",
+    "builtSha256": "f3b9933f6ffc120f1c1c4f4e43e6f8bead7ba497f023ad0efa1f59ae8ecc89ae"
+  },
+  {
+    "module": "src/server/Party.luau",
+    "from": "28daa1a:Party.luau",
+    "sourceSha256": "76cee7f0d35c3a01c76eeca62de0d3977a8b83756db10bed34001a3965c595b1",
+    "builtSha256": "76cee7f0d35c3a01c76eeca62de0d3977a8b83756db10bed34001a3965c595b1"
+  },
+  {
+    "module": "src/server/Purchases.luau",
+    "from": "28daa1a:Purchases.luau",
+    "sourceSha256": "a0bb3c00b207e411764fd00058caad65afc2b5141c0ce33f7d5db6b15c9aeece",
+    "builtSha256": "dafc40aa7fa99375da601b528b9c3f774b580cf04454b16ab8b1bfcafffc420d"
+  },
+  {
+    "module": "src/server/ServerMain.luau",
+    "from": "28daa1a:ServerMain.luau",
+    "sourceSha256": "3cf080f332ad484939738eac0aa6a969a20857f0b561b5941163120d697ea58e",
+    "builtSha256": "042970acee3da0437a37dab09e471e444109e14b03615e8fd78bff830ae94449"
+  },
+  {
+    "module": "src/server/SettingsStore.luau",
+    "from": "28daa1a:SettingsStore.luau",
+    "sourceSha256": "39d5b749421a497e25779803e83fb618af6d22f4313a3db4976091e5b26bcc9e",
+    "builtSha256": "95baa80c5f6f9aab6aebe138b211263187311d1ad5ba5306f1d6f970891e9ce9"
+  },
+  {
+    "module": "src/server/init.server.luau",
+    "from": "28daa1a:init.server.luau",
+    "sourceSha256": "daa500ad6ca9d6600e126ed093d96dee4567d45e4e7f3a00c21e3909ecfd2cab",
+    "builtSha256": "db0ef92ec85c0b56a17f324ee7ce6efe6303c7c10af8d8db9da7c114aaa16f48"
+  },
+  {
+    "module": "src/shared/Airfront.luau",
+    "from": "28daa1a:Airfront.luau",
+    "sourceSha256": "d14b0ba954d78c2b71136ecd158d4674c252fd141ff0b2d85d9c7c665654e2b7",
+    "builtSha256": "d14b0ba954d78c2b71136ecd158d4674c252fd141ff0b2d85d9c7c665654e2b7"
+  },
+  {
+    "module": "src/shared/Assets/ArsenalArt.luau",
+    "from": "28daa1a:ArsenalArt.luau",
+    "sourceSha256": "9365c36f9bcd9eee79444180bf24d6b281e75973d3ea14fac85a62b9ad6d15bb",
+    "builtSha256": "15fa4391aff60f5426b6f165879fa14296069bf00a79caaf386c607ce30dcda8"
+  },
+  {
+    "module": "src/shared/Assets/ArsenalFx.luau",
+    "from": "28daa1a:ArsenalFx.luau",
+    "sourceSha256": "d47f42b3762a9813b833dc3d1da783014ef6f734eee980cd2241517db780c6e1",
+    "builtSha256": "17737c6b575c9d208df5143514e811085f72d43062d8b168c566433696582fbd"
+  },
+  {
+    "module": "src/shared/Assets/ArsenalMaps.luau",
+    "from": "28daa1a:ArsenalMaps.luau",
+    "sourceSha256": "8ba40b5d378738453b8639d86aca142f71474044884c7cfc2d4f645787408837",
+    "builtSha256": "334c04ba2600ee233262381f434e993cd1cff11f6ac611c43a73b4908afc98a0"
+  },
+  {
+    "module": "src/shared/Assets/Audio.luau",
+    "from": "28daa1a:Audio.luau",
+    "sourceSha256": "f06785956c31e610ee1f89bb48e8ee29a8183b921222821d5321ae06615af8b6",
+    "builtSha256": "20ee4d9b1443fe9288019048e09678d46e2836174137f12f453b6f24cb2f0fd3"
+  },
+  {
+    "module": "src/shared/Assets/AudioExtra.luau",
+    "from": "28daa1a:AudioExtra.luau",
+    "sourceSha256": "3dbd052156b4ce5725fd9bde629129cc1f8b8458cb34e5e1676ff07a0934dd6a",
+    "builtSha256": "3dbd052156b4ce5725fd9bde629129cc1f8b8458cb34e5e1676ff07a0934dd6a"
+  },
+  {
+    "module": "src/shared/Assets/AudioUI.luau",
+    "from": "28daa1a:AudioUI.luau",
+    "sourceSha256": "c089f560688432bfaf624b9568c353cfa04a1d2849cba18e5a2bd792bfc775e2",
+    "builtSha256": "c089f560688432bfaf624b9568c353cfa04a1d2849cba18e5a2bd792bfc775e2"
+  },
+  {
+    "module": "src/shared/Assets/Branding.luau",
+    "from": "28daa1a:Branding.luau",
+    "sourceSha256": "09b7a53cbdc19b166d2542f4b80b43cfac45e31111f4155f49edbfa3422ecf34",
+    "builtSha256": "7d50c8fa9e770971e8492fd272b3de5ba7ecb0813699942959e6716f0f90d826"
+  },
+  {
+    "module": "src/shared/Assets/Countryball.luau",
+    "from": "c02b499:Countryball.luau",
+    "sourceSha256": "2b7f4a89de2b294228ecc3aa91ebc37d9c4b92db366749349f7c1d001028b528",
+    "builtSha256": "aa8ff4bfc29f95c389be840b4127ef39c7fcfee4efe2d143012d63641d42684f"
+  },
+  {
+    "module": "src/shared/Assets/CountryballFlags.luau",
+    "from": "28daa1a:CountryballFlags.luau",
+    "sourceSha256": "5a40f12143131cd1b804955c0b0ed8dc37e7956c4bd92ae513ae9a6c911bbeca",
+    "builtSha256": "de5b9f60eb6fba431eadf5f2468e27b2fba1c0beb6d0938b373ee352b2f026e6"
+  },
+  {
+    "module": "src/shared/Assets/CrateArt.luau",
+    "from": "28daa1a:CrateArt.luau",
+    "sourceSha256": "d909533ac212143aaf14c0d539dddf3dd8044705b239cdf31f1410b0317be51b",
+    "builtSha256": "54b3536ab9ae149e5fe3bedebd979614d1f2ec672bc737bd70eee8e34879741a"
+  },
+  {
+    "module": "src/shared/Assets/CrateModel.luau",
+    "from": "28daa1a:CrateModel.luau",
+    "sourceSha256": "5dfc86ff9cbe53026c461395e7c36b54d24635ca84afec0386ed69dc0df4fcae",
+    "builtSha256": "41d4065003a757e8cf176cced445d028538e896ade223e63738388315b28e14f"
+  },
+  {
+    "module": "src/shared/Assets/Flags.luau",
+    "from": "28daa1a:Flags.luau",
+    "sourceSha256": "054f561bfabb47eadc96ea4afb88a9ea4de61745b9ab3522bb12dd001a8a04f9",
+    "builtSha256": "6f87b7dbcbabc05520d09e30928b75f3ca8f2a507b155834ee0d2687596b46e5"
+  },
+  {
+    "module": "src/shared/Assets/MapFx.luau",
+    "from": "28daa1a:MapFx.luau",
+    "sourceSha256": "aef311e8e39f159808aa4ce601ad63a5fb862562c737ca2c003a74d974cd22e3",
+    "builtSha256": "70e4347d38c6970802cfc292c2986aafe9f20c9c3d033ee5263af30bfebefd5e"
+  },
+  {
+    "module": "src/shared/Assets/MapSprites.luau",
+    "from": "28daa1a:MapSprites.luau",
+    "sourceSha256": "441012677a8f8f29f1b1ea34b33248022479bd5acbe8c4bae29d2d8a344b76d6",
+    "builtSha256": "44e80d33beba9b20e0612d328b0088647bf5a18b8a9ebe67ecbc3284df481a4e"
+  },
+  {
+    "module": "src/shared/Assets/MapThumbs.luau",
+    "from": "28daa1a:MapThumbs.luau",
+    "sourceSha256": "4b7af10ede84f561a2e86601a480ec57f345fa27d7871952a07167a4a7898088",
+    "builtSha256": "7c779ec2c9fb5ce3ffeb4417d256e4e7acb2c3c11d6159403f63b1968b74fc4a"
+  },
+  {
+    "module": "src/shared/Assets/RailArt.luau",
+    "from": "28daa1a:RailArt.luau",
+    "sourceSha256": "c03759b3f38e1b8b0b8b80c09cee617b0913613a618c16fc776bb4c52d6c9fab",
+    "builtSha256": "bbc1ae3a2823260b51c2c197c9af9951d3587866352f340bcb2279839eb266f7"
+  },
+  {
+    "module": "src/shared/Assets/RoEmpireIcons.luau",
+    "from": "28daa1a:RoEmpireIcons.luau",
+    "sourceSha256": "64e0a13a6e4db8dc76d79360817ba0d6636dd331c6296eb67cc445c8054cc776",
+    "builtSha256": "93c3955bf753989d5234712edc395d71f5cb81b973cd27ff558d270f35cafab1"
+  },
+  {
+    "module": "src/shared/Assets/ShopFlags.luau",
+    "from": "28daa1a:ShopFlags.luau",
+    "sourceSha256": "518b5b665e548cddb21e6e1afab183c8f8a26f00a49150ae2eb363f5dfc4caba",
+    "builtSha256": "5090006b3d4b3c66c96249c120c58ea81cb4c9946a0df4f5adc6165e0d984918"
+  },
+  {
+    "module": "src/shared/Assets/SkinPreviews.luau",
+    "from": "28daa1a:SkinPreviews.luau",
+    "sourceSha256": "d75bdd560c0fde04ea8d9fb0af43b4014c1853b6ae4920aa9ef741328870abe5",
+    "builtSha256": "3b1e7fbb3b33e1daf8b0d87f36ee067a0d63398b44a5b09eabd9aa7b55859224"
+  },
+  {
+    "module": "src/shared/Assets/Soundtrack.luau",
+    "from": "28daa1a:Soundtrack.luau",
+    "sourceSha256": "3184b309d24b0d9a0bca2a13e3774c007b6870480be3b86f75cb43b7768cc7b6",
+    "builtSha256": "1232d8379de77e154ca533689af2e42629dd7574bda5a0a390799849f07607c3"
+  },
+  {
+    "module": "src/shared/Assets/UIKit.luau",
+    "from": "28daa1a:UIKit.luau",
+    "sourceSha256": "2cbefcf01af1f1bd552fc71bb4fe79582a3b28f57ee6c739c181a640dbd70465",
+    "builtSha256": "89a2de3ddf1378ee7873a167cf4799d5e57e436726ccc755bd4b133d91628ee1"
+  },
+  {
+    "module": "src/shared/Assets/UiIcons.luau",
+    "from": "28daa1a:UiIcons.luau",
+    "sourceSha256": "50669ef7c2c5a30486b84812b0bb53c6294f8e7f395efd1aff272cf5452a9388",
+    "builtSha256": "4703d2fa2fa64fadb4aaaf27050130732934b36371cc824358c33b9d817c8f4a"
+  },
+  {
+    "module": "src/shared/Assets/UiShapes.luau",
+    "from": "28daa1a:UiShapes.luau",
+    "sourceSha256": "82444766fd7c976cb50f605711cde94b98e32b3e3f2e7a09ecfcdbc539946436",
+    "builtSha256": "10a7e6bcdc6e71cef531e0b3151780cad91361e0991c86762866dffbbc8ee513"
+  },
+  {
+    "module": "src/shared/Core/Defs.luau",
+    "from": "28daa1a:Defs.luau",
+    "sourceSha256": "a09b513c773cb754f75c7778ad49a95be337491228e6f3277b92037e1b311933",
+    "builtSha256": "a09b513c773cb754f75c7778ad49a95be337491228e6f3277b92037e1b311933"
+  },
+  {
+    "module": "src/shared/Core/Ev.luau",
+    "from": "28daa1a:Ev.luau",
+    "sourceSha256": "5cc169c7109deebbaf0a0aab39a29df57b248b005fa946c1dc4400536506f774",
+    "builtSha256": "5cc169c7109deebbaf0a0aab39a29df57b248b005fa946c1dc4400536506f774"
+  },
+  {
+    "module": "src/shared/Core/GameState.luau",
+    "from": "28daa1a:GameState.luau",
+    "sourceSha256": "878d5683aea2b16a9d099c8037717f341ffb49774046d7804012be50741af6e3",
+    "builtSha256": "e6be0e71a18238ef91e9fe6110ce31ee21d8ae80a826f439862f6e51e4263061"
+  },
+  {
+    "module": "src/shared/Core/GodotRng.luau",
+    "from": "28daa1a:GodotRng.luau",
+    "sourceSha256": "eac828fd662accc03b3ae85a5e4d4becc37793d357c24053cf261bd9625f6b3e",
+    "builtSha256": "eac828fd662accc03b3ae85a5e4d4becc37793d357c24053cf261bd9625f6b3e"
+  },
+  {
+    "module": "src/shared/Core/MapCodec.luau",
+    "from": "28daa1a:MapCodec.luau",
+    "sourceSha256": "606e1338ec6a675a912e3a5f8e4b5766e5bbdc90592a6ab78718c4f3a7fd2f22",
+    "builtSha256": "606e1338ec6a675a912e3a5f8e4b5766e5bbdc90592a6ab78718c4f3a7fd2f22"
+  },
+  {
+    "module": "src/shared/Core/NumberFormat.luau",
+    "from": "28daa1a:NumberFormat.luau",
+    "sourceSha256": "d95dea7b6cf2a8f31754d60568e76d71d8e07c5eab9365ba1eb18f68b4cd3c37",
+    "builtSha256": "d95dea7b6cf2a8f31754d60568e76d71d8e07c5eab9365ba1eb18f68b4cd3c37"
+  },
+  {
+    "module": "src/shared/Core/Rng.luau",
+    "from": "28daa1a:Rng.luau",
+    "sourceSha256": "6ca21886d14c913ca286b8de4739275828ce598c521224cc237708d8d86de636",
+    "builtSha256": "44b83dceb7946b91d69a5529ea5996d0800bd6dfca7c5194c747b946970e26e8"
+  },
+  {
+    "module": "src/shared/Core/Rules.luau",
+    "from": "28daa1a:Rules.luau",
+    "sourceSha256": "57a7a4de7723d1e8cbbd1e08c64ae4f9216e525734a40ae035e8727fd3e45d69",
+    "builtSha256": "c9026dbe693729e7f6dd4642478fc1255a1d4104dedbc36b16feba57217ce798"
+  },
+  {
+    "module": "src/shared/Core/Signal.luau",
+    "from": "28daa1a:Signal.luau",
+    "sourceSha256": "377adf3a98b2f5f5519aa0616fab9a48dc82b2287337e8c451d319eafea4f89c",
+    "builtSha256": "377adf3a98b2f5f5519aa0616fab9a48dc82b2287337e8c451d319eafea4f89c"
+  },
+  {
+    "module": "src/shared/Core/Sim.luau",
+    "from": "28daa1a:Sim.luau",
+    "sourceSha256": "dc869ccb0040246d207016019a406c160dfe636eb419496e6e35581bc6c81a3e",
+    "builtSha256": "6eb805a084310168b28271c587a724cfddb0b761e0a2714bcc2c962205c5b42f"
+  },
+  {
+    "module": "src/shared/Core/SimAI.luau",
+    "from": "28daa1a:SimAI.luau",
+    "sourceSha256": "4a8bee2312e5e3da4b22ece0e1a406187298a09c1ed887cbdf36aade59d55782",
+    "builtSha256": "83327f2587cc70c5771fe6a5ad4d10a803604b0304a57479c1b7786c147a615a"
+  },
+  {
+    "module": "src/shared/Core/SimAIEconomy.luau",
+    "from": "28daa1a:SimAIEconomy.luau",
+    "sourceSha256": "65ec3dd1b73a519955aa5ff9187cbe7d43f4d0e97445fb9621bb51e71114eaa1",
+    "builtSha256": "64e8ec706b0e93e32fa5be2d8832362e540162463f5c9595c8772df3a168e2b6"
+  },
+  {
+    "module": "src/shared/Core/SimArsenal.luau",
+    "from": "28daa1a:SimArsenal.luau",
+    "sourceSha256": "4828bc914bea3c43dd648e86329672d64b2c4b2dbded7da79931b2cd5eb8991a",
+    "builtSha256": "bef03390cbeaf0a9fadd01581cebec43aa638c094f870ab72670a0a14634834f"
+  },
+  {
+    "module": "src/shared/Core/SimAttacks.luau",
+    "from": "28daa1a:SimAttacks.luau",
+    "sourceSha256": "a25c7eb6aa06d631e5239ededc45d6b76cfd2a4af5061959c73d902d91d6f2e4",
+    "builtSha256": "20552c899760510811490af36feb81c949c426a4e3e5271ea3699928a9b39135"
+  },
+  {
+    "module": "src/shared/Core/SimColors.luau",
+    "from": "28daa1a:SimColors.luau",
+    "sourceSha256": "a92180597564fcd677c4bad3615495459405611e56353da72adf1e0b9c3d2995",
+    "builtSha256": "d1728ce9e7813de3ae18209e6e27f7932b7a3241f6ff914b9df07bae437539a7"
+  },
+  {
+    "module": "src/shared/Core/SimNav.luau",
+    "from": "28daa1a:SimNav.luau",
+    "sourceSha256": "e1da4c4e23f03b028e4228cca7f7b5b8542a50f326df1a85ae0abbbcb81d4517",
+    "builtSha256": "403f889e551e22239468916a2affaf6ec121e593ca24a7d5b2287b66ca0d8683"
+  },
+  {
+    "module": "src/shared/Core/SimNaval.luau",
+    "from": "28daa1a:SimNaval.luau",
+    "sourceSha256": "46418ec9a9dde21cba49ca396a1ccf09ca6b43dea4bfecb9d4b54e3c928c7d88",
+    "builtSha256": "a8c5b215de92b0ad3ad58577d09f47ef824411d26df231ffb72a0d535dcf5761"
+  },
+  {
+    "module": "src/shared/Core/SimNukes.luau",
+    "from": "28daa1a:SimNukes.luau",
+    "sourceSha256": "56b8a0d15524848253f9f3af88c3c2f38406803583a192c967e51535742de334",
+    "builtSha256": "b0c60f8ec5bafa101f1e9cc247563306b631f22990c9d891da503c7e5f19b267"
+  },
+  {
+    "module": "src/shared/Core/SimState.luau",
+    "from": "28daa1a:SimState.luau",
+    "sourceSha256": "a872e98d00d5264f6bf8c33d80b741578de0a9bf6504aba107be1cb5162d8a32",
+    "builtSha256": "faa6d399ec1b803c7c4f566e99540384c30636b01e4bf92699d1093ee3c45515"
+  },
+  {
+    "module": "src/shared/Core/SimStructures.luau",
+    "from": "28daa1a:SimStructures.luau",
+    "sourceSha256": "9cf59158f104dcabc6d99775d9bf7b9123c3a1de1e5d14d6b1fff1e0e98c05d4",
+    "builtSha256": "6c9cb2e207fd504202c40e65e16ac4a87d19feececeddcc57060a051f85d3f9c"
+  },
+  {
+    "module": "src/shared/Core/SimWarships.luau",
+    "from": "28daa1a:SimWarships.luau",
+    "sourceSha256": "c55928a048904452c44019d7963053fc615de6ecf127e2f3966d56a1bb5d0cc6",
+    "builtSha256": "7425cd7c90e4f98fe904ddb0eb6006c74965c9e380e67d6cf5f61f31dc716ba3"
+  },
+  {
+    "module": "src/shared/Core/Teams.luau",
+    "from": "28daa1a:Teams.luau",
+    "sourceSha256": "22771c632fec14e69fa67e7f9e44f52b7f216e8df79b877057e1319778966525",
+    "builtSha256": "9bc4ae73679d59ef215d97aa00a579d680fbd835a17a4f8281ef8562fb76fcdf"
+  },
+  {
+    "module": "src/shared/Core/WorldMap.luau",
+    "from": "28daa1a:WorldMap.luau",
+    "sourceSha256": "4c3d2051e47a08fd63ea0d46cb7047069ac3bdd40b33ac27faaa5840d0a80e9d",
+    "builtSha256": "40a7373366fae6829b9177ab0630d571718aa810d46e18aba1e9d208f78cba2c"
+  },
+  {
+    "module": "src/shared/Data/Arsenal.luau",
+    "from": "c02b499:Arsenal.luau",
+    "sourceSha256": "030cce1d3b6bb07598e0dcaa2fa8fcfed2cd28a5c5d337d17084c4bb95abe0cf",
+    "builtSha256": "7a581fa02be2d00185b583353bbfb6c66bab660cb1132bde67c6d5ff61199a90"
+  },
+  {
+    "module": "src/shared/Data/BotNames.luau",
+    "from": "28daa1a:BotNames.luau",
+    "sourceSha256": "00f9cc07e3ccfc98dd8bf33ea78e5feed9acbe292b5f78e9b6b00795edf63421",
+    "builtSha256": "00f9cc07e3ccfc98dd8bf33ea78e5feed9acbe292b5f78e9b6b00795edf63421"
+  },
+  {
+    "module": "src/shared/Data/Cosmetics.luau",
+    "from": "28daa1a:Cosmetics.luau",
+    "sourceSha256": "4409c68404854d3d3658c7349f4f1f3023cd96bd537a01c69520f983cafac4d4",
+    "builtSha256": "5eaca3edb0b1e8aa17b85d945f9e76a5f081249e4e778bbbe4f56e2c9b22696d"
+  },
+  {
+    "module": "src/shared/Data/MapList.luau",
+    "from": "28daa1a:MapList.luau",
+    "sourceSha256": "2d9bbbbd7edf4862c85b88059574beeae25a756d847c20904f1cc72093282c48",
+    "builtSha256": "2d9bbbbd7edf4862c85b88059574beeae25a756d847c20904f1cc72093282c48"
+  },
+  {
+    "module": "src/shared/Data/Maps/World.luau",
+    "from": "28daa1a:World.luau",
+    "sourceSha256": "f3869869acc15faa30f45db0ca4831a8cec6b6a120a84adca9227de144edbc64",
+    "builtSha256": "f3869869acc15faa30f45db0ca4831a8cec6b6a120a84adca9227de144edbc64"
+  },
+  {
+    "module": "src/shared/Data/Nations.luau",
+    "from": "28daa1a:Nations.luau",
+    "sourceSha256": "2f7e93de0af0a5beea98d72bf12e9c6225ecb5bdd7fa6f151802448d238352c5",
+    "builtSha256": "2f7e93de0af0a5beea98d72bf12e9c6225ecb5bdd7fa6f151802448d238352c5"
+  },
+  {
+    "module": "src/shared/Data/Products.luau",
+    "from": "28daa1a:Products.luau",
+    "sourceSha256": "4d40324b800441158aaccc5f05b2400a7de49926833f5c3d8134c8a0ece6e051",
+    "builtSha256": "c9bf07e4911aae0758a9438d3acd0d929924a401ecdbd37b64bf15000954f5aa"
+  },
+  {
+    "module": "src/shared/Data/Shop.luau",
+    "from": "28daa1a:Shop.luau",
+    "sourceSha256": "2f350e1ef087b387e159b260ba6d497fb62e9b10541ff65ea010c6f9f2e93004",
+    "builtSha256": "41a9b5f56410a4ee68e845f595f0b1f9ed06f426a219cfbb5b50f0c109d37119"
+  },
+  {
+    "module": "src/shared/Data/Staging.luau",
+    "from": "28daa1a:Staging.luau",
+    "sourceSha256": "196ffa484cee4e1ecf36aa00ce83c17f2be1f10bdc4fb818a8041af7546102d2",
+    "builtSha256": "196ffa484cee4e1ecf36aa00ce83c17f2be1f10bdc4fb818a8041af7546102d2"
+  },
+  {
+    "module": "src/shared/Data/Stars.luau",
+    "from": "28daa1a:Stars.luau",
+    "sourceSha256": "39d19e6af3799ced2522113b35415c2b653ad31dcb99fa37cbe33da7b4a27e11",
+    "builtSha256": "3fcc598d8456e59e5017561663ebfe70f50be24311cde4326817a9c2078e8507"
+  },
+  {
+    "module": "src/shared/Data/Starter.luau",
+    "from": "28daa1a:Starter.luau",
+    "sourceSha256": "70f7bdb3902884b6b2f81aa31c8a44343e051259bdefe3c269a85270a85349ce",
+    "builtSha256": "70f7bdb3902884b6b2f81aa31c8a44343e051259bdefe3c269a85270a85349ce"
+  },
+  {
+    "module": "src/shared/Data/Subscription.luau",
+    "from": "28daa1a:Subscription.luau",
+    "sourceSha256": "575d57201a5e300038dae3f3d3edc84c58f36ea55bf96207450ebfcbd06aac60",
+    "builtSha256": "b8d1e251556f821fd70f7184a81963f5aadbd40a4cce332c0f730af4f175064f"
+  },
+  {
+    "module": "src/shared/Data/Tribes.luau",
+    "from": "28daa1a:Tribes.luau",
+    "sourceSha256": "1e7b8ed4ae4e7b915c3520505262d6dfda93b123ab6e4633970d0aa2d9b2765e",
+    "builtSha256": "1e7b8ed4ae4e7b915c3520505262d6dfda93b123ab6e4633970d0aa2d9b2765e"
+  },
+  {
+    "module": "src/shared/Data/Tutorial.luau",
+    "from": "c02b499:Tutorial.luau",
+    "sourceSha256": "3dd9f6c3273d153b1c1b369c0b84d5104b4140034ab747be0ce3f14c950220d0",
+    "builtSha256": "aa7af0a3bdf4f097093225e0830e8351eb9a299ad7ab61f99272a978d705f185"
+  },
+  {
+    "module": "src/shared/Net/Coop.luau",
+    "from": "28daa1a:Coop.luau",
+    "sourceSha256": "0b7066c18f5d320d8e9c0fa677538deb6a0ad4bfec485ee5f5ff41199a1853b4",
+    "builtSha256": "0b7066c18f5d320d8e9c0fa677538deb6a0ad4bfec485ee5f5ff41199a1853b4"
+  },
+  {
+    "module": "src/shared/Net/MapFetch.luau",
+    "from": "28daa1a:MapFetch.luau",
+    "sourceSha256": "a0a3c226c0fe423860b31128b52d8d662ef566443ed55bdeb90951ddc8158d20",
+    "builtSha256": "a0a3c226c0fe423860b31128b52d8d662ef566443ed55bdeb90951ddc8158d20"
+  },
+  {
+    "module": "src/shared/Net/Protocol.luau",
+    "from": "28daa1a:Protocol.luau",
+    "sourceSha256": "7b1b0b0c73dce30123041dfd81ba6ae666ca21817c79c2ca240e2ce95d171528",
+    "builtSha256": "067b582663f47aabc4023b07e5ba691a702f33b95c1dd23eec4a5115cd8c9b17"
+  },
+  {
+    "module": "src/shared/Net/Settings.luau",
+    "from": "28daa1a:Settings.luau",
+    "sourceSha256": "4b97e5a3880eb4e0488449076a6729c28082e441f1c65f61c04261460d6cbf30",
+    "builtSha256": "4b97e5a3880eb4e0488449076a6729c28082e441f1c65f61c04261460d6cbf30"
+  },
+  {
+    "module": "src/server/Rankings.luau",
+    "sourceSha256": null,
+    "from": "Ramascar, 19 December 2026",
+    "builtSha256": "bcc3bae5b8694b37a8848fc0d0ef763a285b49044e26ca51b8a4d8fad390cba8"
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "name": "airfield",
+    "w": 80,
+    "h": 80,
+    "sha256": "e6990211ad3eddc04c2ac0609034705bef07d6dc8f581504d86c26abcd1c2e45"
+  },
+  {
+    "name": "alliance",
+    "w": 80,
+    "h": 80,
+    "sha256": "676ca7258ea5b4b201fe22e28379c17fc7f7b18efd2eab146a037916353ebdb1"
+  },
+  {
+    "name": "artillery",
+    "w": 80,
+    "h": 80,
+    "sha256": "7c4516507f8a74e95500eaead10a0c755f651bbb136e00fa62168d9f4e7dd1a7"
+  },
+  {
+    "name": "atom",
+    "w": 80,
+    "h": 80,
+    "sha256": "6d63d3458c60018a041ed223a8d645da23ecc0947dead72350d5d8fd5971a383"
+  },
+  {
+    "name": "attack",
+    "w": 80,
+    "h": 80,
+    "sha256": "dd20639a28a6f81e3d28359cee8da6f41ae9e9dc2b09ce1e530e9f07f21bed81"
+  },
+  {
+    "name": "betray",
+    "w": 80,
+    "h": 80,
+    "sha256": "42c2a049fa2dd309b00075e10b211505ea5733c7ca4a034f4d1f4f6e862d57a3"
+  },
+  {
+    "name": "boat",
+    "w": 80,
+    "h": 80,
+    "sha256": "57ed5b54891415cc829e03a214af6ddf5f69faa2f126d2d7bc8b1c22dd829317"
+  },
+  {
+    "name": "check",
+    "w": 80,
+    "h": 80,
+    "sha256": "9a5990d84c2fd5293e8f7cb091f67979959b69a36f8ec2c2c2a8ada18117880e"
+  },
+  {
+    "name": "city",
+    "w": 80,
+    "h": 80,
+    "sha256": "976018eb79eaaa0f82baef05ff88a5d7962a4e68feab8013f4e3418e647b7487"
+  },
+  {
+    "name": "clock",
+    "w": 80,
+    "h": 80,
+    "sha256": "e721b8e4396ea0a49b67df9d450e332e691eec05434fe4ee3739c6d35a486d92"
+  },
+  {
+    "name": "close",
+    "w": 80,
+    "h": 80,
+    "sha256": "f8d668331427c6a2b16adc02546b8a53852d29a39e12bf12847b1e8fcc595949"
+  },
+  {
+    "name": "crown",
+    "w": 80,
+    "h": 80,
+    "sha256": "740d56fc8b2e07d0774f7e72c3a2c48f6d65dcb30309139cd9a984087497344b"
+  },
+  {
+    "name": "defense",
+    "w": 80,
+    "h": 80,
+    "sha256": "5207876c058db232a749d447c719e13f51522260ed7ec4397bfd41190e191e44"
+  },
+  {
+    "name": "donate",
+    "w": 80,
+    "h": 80,
+    "sha256": "3f514f769740904391364639b2fbb2393b76403900a3b1dafb0b2e6b44a7ae4f"
+  },
+  {
+    "name": "exit",
+    "w": 80,
+    "h": 80,
+    "sha256": "d30be42ee0cfd5d8b0d7ee6ac27fb4bb7e70c5b3ce92276476e9a775afde34f1"
+  },
+  {
+    "name": "eye",
+    "w": 80,
+    "h": 80,
+    "sha256": "8c712ef2186ef6e91238f2dd86ca558a610e306f2040a2dd8057e1a8a7718280"
+  },
+  {
+    "name": "factory",
+    "w": 80,
+    "h": 80,
+    "sha256": "0fdb780e7a36dcfe36608733698bb2e959540ff1beec07561ba8355384c04884"
+  },
+  {
+    "name": "globe",
+    "w": 80,
+    "h": 80,
+    "sha256": "da5a466b29fa29f7fccaec32e687caa3a823961162b8a97f97b32ce9ccf4c373"
+  },
+  {
+    "name": "gold",
+    "w": 80,
+    "h": 80,
+    "sha256": "42c0bad294de13a14e1d2f574452083d050404b685c40ff8aa2f23e24be95eb4"
+  },
+  {
+    "name": "help",
+    "w": 80,
+    "h": 80,
+    "sha256": "6d158f9f573a789ab858b881bb95e0a0658455bd111832fedf44219fce7b79a4"
+  },
+  {
+    "name": "hydrogen",
+    "w": 80,
+    "h": 80,
+    "sha256": "8cf5d96b5dfa24dbdac5cec5c5419083a626db46abb054e160116bc7d3f2b851"
+  },
+  {
+    "name": "leaderboard",
+    "w": 80,
+    "h": 80,
+    "sha256": "de154d699e4822477c29eb1a351b5fae788b047ddd29312608eb117544936e73"
+  },
+  {
+    "name": "mirv",
+    "w": 80,
+    "h": 80,
+    "sha256": "a17ed0d9945c2ab518b21c69fa36903ed4daf9e1636ee251573fa5c6795a5983"
+  },
+  {
+    "name": "music_off",
+    "w": 80,
+    "h": 80,
+    "sha256": "cefdd8ca70b42886c908dd52534b16b0dd5089577ebcc21daa7d1d9ba178f300"
+  },
+  {
+    "name": "music_on",
+    "w": 80,
+    "h": 80,
+    "sha256": "aa00132b57d90240127a91c25e7d921e54270d67ccc8bf567caabd966ab8dc07"
+  },
+  {
+    "name": "play",
+    "w": 80,
+    "h": 80,
+    "sha256": "94f430ee2f398bbb55222e3ae7c845bc5de6cacba3224d0086e9a09bea2e34a4"
+  },
+  {
+    "name": "port",
+    "w": 80,
+    "h": 80,
+    "sha256": "bbd6ce258304f609f383382f1c43b170187c786ac125d891fafa6e5df8bc69fd"
+  },
+  {
+    "name": "railgun",
+    "w": 80,
+    "h": 80,
+    "sha256": "d64bab007cf0de6dfb4c255b79d324e5538d6afd7829c31a17ef1109a7ae9a02"
+  },
+  {
+    "name": "retreat",
+    "w": 80,
+    "h": 80,
+    "sha256": "54158d40227376ec0454d5f3565a03c14beb2cb9a3fe26ab0eb032b2b03acbc1"
+  },
+  {
+    "name": "sam",
+    "w": 80,
+    "h": 80,
+    "sha256": "feb0a65280290f1c41bc8ac80591a141e71ebc786a50d4457083a51c618e1254"
+  },
+  {
+    "name": "settings",
+    "w": 80,
+    "h": 80,
+    "sha256": "495186b6968337fe9f2946d439d91e42ddb815004051843aaf5438156c4dc7e8"
+  },
+  {
+    "name": "shop",
+    "w": 80,
+    "h": 80,
+    "sha256": "e90f632aee98c4181ad1e954d169e8dfc4bdfa4b6d8df355e6122a3c2fb16952"
+  },
+  {
+    "name": "silo",
+    "w": 80,
+    "h": 80,
+    "sha256": "8f02d7563eaac3f2073a507d023e02b6c9703e4d64cd05bb5039b797a4fd4358"
+  },
+  {
+    "name": "skull",
+    "w": 80,
+    "h": 80,
+    "sha256": "808ce13fbdc07a07fc0474efb842c0e0ed77b158d31ee2e6af40cd57239d323c"
+  },
+  {
+    "name": "star",
+    "w": 80,
+    "h": 80,
+    "sha256": "d1d79e06ba718dff5fc5386e2497b182ca3cc384ab6450533cff56095a5ea6d7"
+  },
+  {
+    "name": "target",
+    "w": 80,
+    "h": 80,
+    "sha256": "4bde0aebed22c5490b0781daab1324b1e3adbec05a4426cea15126cd29e3043f"
+  },
+  {
+    "name": "troops",
+    "w": 80,
+    "h": 80,
+    "sha256": "3decdcdedc4f4cf8dcb6b5f8dfed3b49883cf10edde8fe10c0965689972f68a2"
+  },
+  {
+    "name": "users",
+    "w": 80,
+    "h": 80,
+    "sha256": "0f8d526efb2c4461e5537edd89a0db929cd9213740a3190e172fbfb95d90d142"
+  },
+  {
+    "name": "warship",
+    "w": 80,
+    "h": 80,
+    "sha256": "83c6ee2f3c6e4247883244a35131cc842e566fc4ce090229eb9267735cc2f859"
+  },
+  {
+    "name": "neutral",
+    "w": 72,
+    "h": 72,
+    "sha256": "0256100b776558e338792e11c8b1d3b4bb764c8e7cc9db50c885a3e2d66855d5"
+  },
+  {
+    "name": "angry",
+    "w": 72,
+    "h": 72,
+    "sha256": "522a28bd5353d75307d55ace29cd629d0b8f22caee7c41666a4c04c990fadae8"
+  },
+  {
+    "name": "sad",
+    "w": 72,
+    "h": 72,
+    "sha256": "dacd88e0234b9f697728795064fe89c5d91ee3d79efe97144c8e311a71490357"
+  },
+  {
+    "name": "happy",
+    "w": 72,
+    "h": 72,
+    "sha256": "47fe6dd5000698f69703c6970bb46324aa54589d7788af59f3550c399c5d2796"
+  },
+  {
+    "name": "smug",
+    "w": 72,
+    "h": 72,
+    "sha256": "87e0ce347e84c28defd16478a1a15f02e5b7b67bff4e4ca3ba05a94bb09fdd51"
+  },
+  {
+    "name": "scared",
+    "w": 72,
+    "h": 72,
+    "sha256": "358d1c64b40afbbf051007b7124615cea9fdc7434fea25210c535a2bb311e3b5"
+  },
+  {
+    "name": "dead",
+    "w": 72,
+    "h": 72,
+    "sha256": "9a5b718a6b095a2cf72782fd4c388d313e3aa0493c9b0b4b3f78dcd6c1d06a52"
+  },
+  {
+    "name": "helmet",
+    "w": 80,
+    "h": 80,
+    "sha256": "a2f7034c50caa5976090aa97ab115961e49d4a870f29db6c7a29c9352034c512"
+  },
+  {
+    "name": "rifle",
+    "w": 80,
+    "h": 80,
+    "sha256": "709a736595bab260c4bbb9cfaa8e671e031716ff044fe3f62781ebceb54e576d"
+  },
+  {
+    "name": "flags1",
+    "w": 512,
+    "h": 512,
+    "sha256": "1e51e14095adc6cd4c3de5b87a1029275dabae55ef553d8c2e2a47f91f0beb91"
+  },
+  {
+    "name": "flags2",
+    "w": 512,
+    "h": 256,
+    "sha256": "80c47a773e48b0dca0041f532fa76786f8d9296c894d6133c91c7a246a1c19a1"
+  },
+  {
+    "name": "flags3",
+    "w": 512,
+    "h": 512,
+    "sha256": "abd4c66a6420f6365b6ce33820709ea6bdd84825b5e20e33659037bfd416765f"
+  },
+  {
+    "name": "flags4",
+    "w": 512,
+    "h": 512,
+    "sha256": "68b15ae2c3dbabd8c83ef157ee0005263826ecb8257192e2665314ef5aed27b4"
+  },
+  {
+    "name": "flags5",
+    "w": 512,
+    "h": 320,
+    "sha256": "440ca5a0ad322bfd0923772f9fb3fc74c75fed126b46e626a2e1da0c4cf99a0e"
+  },
+  {
+    "name": "structures",
+    "w": 720,
+    "h": 80,
+    "sha256": "df3424086443161f78ff68e003fb81c3309bc47daceb08f8e25839f18c3c55fa"
+  },
+  {
+    "name": "battlefx",
+    "w": 720,
+    "h": 218,
+    "sha256": "30768c9ef49b5cbfeb5ae1e31150506b797593ae19cea4c73804d107bea54d48"
+  },
+  {
+    "name": "previews",
+    "w": 980,
+    "h": 368,
+    "sha256": "55477db9f2e68cb33364103871f125265997669aea9e2b70bfba0d7d99411119"
+  },
+  {
+    "name": "badges1",
+    "w": 464,
+    "h": 468,
+    "sha256": "4a5a30fad06ad33e385102ef15d54dd24564be7291d7015b4360630a25c5e22f"
+  },
+  {
+    "name": "badges2",
+    "w": 464,
+    "h": 156,
+    "sha256": "82a8d076f1d19b53cd8eb58e47eed49846dd4928745e3f99b9a576da737346ba"
+  },
+  {
+    "name": "glow",
+    "w": 128,
+    "h": 128,
+    "sha256": "977632a4db7deccdb93d097289b24b8f4a6f0ec57917f134fc0e2c0910ac2278"
+  },
+  {
+    "name": "rays",
+    "w": 128,
+    "h": 128,
+    "sha256": "3af861f1b7aa099efa405d98cf95671b11d6d3cee172d0f712c3ed4e8b650399"
+  },
+  {
+    "name": "sparkle",
+    "w": 128,
+    "h": 128,
+    "sha256": "de12805c53f2e334f1a99f9f54a80a3275e209e7e78947e24cc0d5b2c5f18f67"
+  }
+]
